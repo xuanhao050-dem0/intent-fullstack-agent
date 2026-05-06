@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Outputs
+outputs/*.json
+outputs/*.yaml
+outputs/*.md
+outputs/*.log
+outputs/*.patch
+
+# Demo workspace
+demo_workspace/backend/*/target/
+demo_workspace/frontend/*/node_modules/
+demo_workspace/frontend/*/dist/
+
+# OS
+.DS_Store
+Thumbs.db
